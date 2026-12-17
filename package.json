@@ -67,7 +67,7 @@
     "extract-text-webpack-plugin": "^3.0.2",
     "fabric": "1.6.7",
     "file-loader": "^4.0.0",
-    "glob": "^7.1.2",
+    "glob": "^14.0.6",
     "immutability-helper": "^2.7.1",
     "inputmask": "^5.0.0",
     "intl": "^1.2.5",
